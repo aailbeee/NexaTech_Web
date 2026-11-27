@@ -6,18 +6,154 @@
   <title>Web Labs Starter</title>
 </head>
 <body>
-  <header class="u-header">
-    <nav class="u-nav">
-      <a href="#" class="u-logo">MySite</a>
-      <ul class="u-menu">
-        <li><a href="#/home">Home</a></li>
-        <li><a href="#/list">List</a></li>
-        <li><a href="#/about">About</a></li>
+  <header class="header">
+  <nav class="header__nav" aria-label="Main navigation">
+    <a href="./index.html" class="header__logo">NexaTech</a>
+
+    <ul class="header__menu">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./services.html">Services</a></li>
+      <li><a href="./case-studies.html">Case Studies</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+  <main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__content">
+      <h1 id="hero-title" class="hero__title">
+        Technology solutions that move your business forward
+      </h1>
+
+      <p class="hero__description">
+        We help businesses innovate, scale, and succeed
+        with modern technology solutions.
+      </p>
+
+      <a href="./services.html" class="hero__button">
+        Explore Services
+      </a>
+    </div>
+  </section>
+
+<section class="services" aria-labelledby="services-title">
+  <h2 id="services-title" class="services__title">What We Do</h2>
+
+  <p class="services__description">
+    We provide innovative IT solutions to help your business grow.
+  </p>
+
+  <div class="services__list">
+    <article class="service-card">
+      <h3 class="service-card__title">IT Consulting</h3>
+      <p class="service-card__description">
+        Expert technology guidance to help your business grow and innovate.
+      </p>
+      <a href="./services.html#consulting" class="service-card__link">
+        Learn More
+      </a>
+    </article>
+
+    <article class="service-card">
+      <h3 class="service-card__title">Cloud Solutions</h3>
+      <p class="service-card__description">
+        Modernize your infrastructure with secure cloud technologies.
+      </p>
+      <a href="./services.html#cloud" class="service-card__link">
+        Learn More
+      </a>
+    </article>
+
+    <article class="service-card">
+      <h3 class="service-card__title">Software Development</h3>
+      <p class="service-card__description">
+        Custom software solutions designed to meet your business needs.
+      </p>
+      <a href="./services.html#development" class="service-card__link">
+        Learn More
+      </a>
+    </article>
+  </div>
+</section>
+
+<section class="case-studies" aria-labelledby="cases-title">
+  <h2 id="cases-title" class="case-studies__title">
+    Featured Case Studies
+  </h2>
+
+  <p class="case-studies__description">
+    Explore some of our recent technology projects.
+  </p>
+
+  <div class="case-studies__list">
+    <article class="case-card">
+      <h3 class="case-card__title">
+        Cloud Migration Project
+      </h3>
+
+      <p class="case-card__description">
+        Helped a retail company modernize its infrastructure
+        and improve scalability.
+      </p>
+
+      <a href="./case-studies.html#cloud-migration"
+         class="case-card__link">
+        View Case Study
+      </a>
+    </article>
+
+    <article class="case-card">
+      <h3 class="case-card__title">
+        Data Analytics Platform
+      </h3>
+
+      <p class="case-card__description">
+        Built an analytics platform for smarter business decisions.
+      </p>
+
+      <a href="./case-studies.html#data-analytics"
+         class="case-card__link">
+        View Case Study
+      </a>
+    </article>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="cta-title">
+  <h2 id="cta-title" class="cta__title">
+    Ready to transform your business?
+  </h2>
+
+  <p class="cta__description">
+    Let's discuss how NexaTech can help you achieve your goals.
+  </p>
+
+  <a href="./contact.html" class="cta__button">
+    Contact Us
+  </a>
+</section>
+
+</main>
+  
+<footer class="footer">
+  <div class="footer__content">
+    <a href="./index.html" class="footer__logo">NexaTech</a>
+
+    <nav class="footer__nav" aria-label="Footer navigation">
+      <ul class="footer__menu">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./case-studies.html">Case Studies</a></li>
+        <li><a href="./contact.html">Contact</a></li>
       </ul>
     </nav>
-  </header>
-  <main id="app"></main>
-  <footer class="u-footer">© 2025</footer>
+  </div>
+
+  <p class="footer__copyright">
+    © 2026 NexaTech. All rights reserved.
+  </p>
+</footer>
+
   <script type="module" src="/src/js/main.js"></script>
 </body>
 </html>
