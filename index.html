@@ -6,18 +6,7 @@
   <title>Web Labs Starter</title>
 </head>
 <body>
-  <header class="header">
-  <nav class="header__nav" aria-label="Main navigation">
-    <a href="./index.html" class="header__logo">NexaTech</a>
-
-    <ul class="header__menu">
-      <li><a href="./index.html">Home</a></li>
-      <li><a href="./services.html">Services</a></li>
-      <li><a href="./case-studies.html">Case Studies</a></li>
-      <li><a href="./contact.html">Contact</a></li>
-    </ul>
-  </nav>
-</header>
+  <%- include('src/partials/header.ejs', { page: 'home' }) %>
   <main>
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__content">
@@ -151,24 +140,7 @@
 
 </main>
   
-<footer class="footer">
-  <div class="footer__content">
-    <a href="./index.html" class="footer__logo">NexaTech</a>
-
-    <nav class="footer__nav" aria-label="Footer navigation">
-      <ul class="footer__menu">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./services.html">Services</a></li>
-        <li><a href="./case-studies.html">Case Studies</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-
-  <p class="footer__copyright">
-    © 2026 NexaTech. All rights reserved.
-  </p>
-</footer>
+<%- include('src/partials/footer.ejs') %>
 
   <script type="module" src="/src/js/main.js"></script>
 </body>
