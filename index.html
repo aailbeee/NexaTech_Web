@@ -1,147 +1,151 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web Labs Starter</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexaTech | Home</title>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "NexaTech",
+  "description": "IT consulting, cloud solutions, software development, and digital transformation services."
+}
+</script>
 </head>
+
 <body>
   <%- include('src/partials/header.ejs', { page: 'home' }) %>
-  <main>
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__content">
-      <h1 id="hero-title" class="hero__title">
-        Technology solutions that move your business forward
-      </h1>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title" data-i18n="home.hero.title">
+            Technology solutions that move your business forward
+          </h1>
 
-      <p class="hero__description">
-        We help businesses innovate, scale, and succeed
-        with modern technology solutions.
-      </p>
+          <p class="hero__description" data-i18n="home.hero.description">
+            We help businesses innovate, scale, and succeed
+            with modern technology solutions.
+          </p>
 
-      <a href="./services.html" class="hero__button">
-        Explore Services
-      </a>
-    </div>
+          <a href="./services.html" class="hero__button" data-i18n="home.hero.button">
+            Explore Services
+          </a>
+        </div>
 
-<div class="hero__illustration">
-  <picture>
-    <source
-      media="(max-width: 767px)"
-      srcset="/images/hero-mobile.webp"
-      type="image/webp"
-    >
-    <img
-      src="/images/hero-desktop.webp"
-      alt="Cloud Solutions, Software Development, and Digital Growth"
-      width="560"
-      height="340"
-    >
-  </picture>
-</div>
-  </section>
+        <div class="hero__illustration">
+          <picture>
+            <source media="(max-width: 767px)" srcset="/images/hero-mobile.webp" type="image/webp">
+            <img src="/images/hero-desktop.webp" alt="Cloud Solutions, Software Development, and Digital Growth"
+              width="560" height="340">
+          </picture>
+        </div>
+      </section>
 
-<section class="services" aria-labelledby="services-title">
-  <h2 id="services-title" class="services__title">What We Do</h2>
+      <section class="services" aria-labelledby="services-title">
+        <h2 id="services-title" class="services__title" data-i18n="home.services.title">
+          What We Do
+        </h2>
 
-  <p class="services__description">
-    We provide innovative IT solutions to help your business grow.
-  </p>
+        <p class="services__description" data-i18n="home.services.description">
+          We provide innovative IT solutions to help your business grow.
+        </p>
 
-  <div class="services__list">
-    <article class="service-card">
-      <h3 class="service-card__title">IT Consulting</h3>
-      <p class="service-card__description">
-        Expert technology guidance to help your business grow and innovate.
-      </p>
-      <a href="./services.html#consulting" class="service-card__link">
-        Learn More
-      </a>
-    </article>
+        <div class="services__list">
+          <article class="service-card">
+            <h3 class="service-card__title" data-i18n="home.services.consulting.title">IT Consulting</h3>
+            <p class="service-card__description" data-i18n="home.services.consulting.description">
+              Expert technology guidance to help your business grow and innovate.
+            </p>
+            <a href="./services.html#consulting" class="service-card__link" data-i18n="home.services.consulting.link">
+              Learn More
+            </a>
+          </article>
 
-    <article class="service-card">
-      <h3 class="service-card__title">Cloud Solutions</h3>
-      <p class="service-card__description">
-        Modernize your infrastructure with secure cloud technologies.
-      </p>
-      <a href="./services.html#cloud" class="service-card__link">
-        Learn More
-      </a>
-    </article>
+          <article class="service-card">
+            <h3 class="service-card__title" data-i18n="home.services.cloud.title">Cloud Solutions</h3>
+            <p class="service-card__description" data-i18n="home.services.cloud.description">
+              Modernize your infrastructure with secure cloud technologies.
+            </p>
+            <a href="./services.html#cloud" class="service-card__link" data-i18n="home.services.cloud.link">
+              Learn More
+            </a>
+          </article>
 
-    <article class="service-card">
-      <h3 class="service-card__title">Software Development</h3>
-      <p class="service-card__description">
-        Custom software solutions designed to meet your business needs.
-      </p>
-      <a href="./services.html#development" class="service-card__link">
-        Learn More
-      </a>
-    </article>
-  </div>
-</section>
+          <article class="service-card">
+            <h3 class="service-card__title" data-i18n="home.services.development.title">Software Development</h3>
+            <p class="service-card__description" data-i18n="home.services.development.description">
+              Custom software solutions designed to meet your business needs.
+            </p>
+            <a href="./services.html#development" class="service-card__link" data-i18n="home.services.development.link">
+              Learn More
+            </a>
+          </article>
+        </div>
+      </section>
 
-<section class="case-studies" aria-labelledby="cases-title">
-  <h2 id="cases-title" class="case-studies__title">
-    Featured Case Studies
-  </h2>
 
-  <p class="case-studies__description">
-    Explore some of our recent technology projects.
-  </p>
+      <section class="case-studies" aria-labelledby="cases-title">
+        <h2 id="cases-title" class="case-studies__title" data-i18n="home.cases.title">
+          Featured Case Studies
+        </h2>
 
-  <div class="case-studies__list">
-    <article class="case-card">
-      <h3 class="case-card__title">
-        Cloud Migration Project
-      </h3>
+        <p class="case-studies__description" data-i18n="home.cases.description">
+          Explore some of our recent technology projects.
+        </p>
 
-      <p class="case-card__description">
-        Helped a retail company modernize its infrastructure
-        and improve scalability.
-      </p>
+        <div class="case-studies__list">
+          <article class="case-card">
+            <h3 class="case-card__title" data-i18n="home.cases.cloud.title">
+              Cloud Migration Project
+            </h3>
 
-      <a href="./case-studies.html#cloud-migration"
-         class="case-card__link">
-        View Case Study
-      </a>
-    </article>
+            <p class="case-card__description" data-i18n="home.cases.cloud.description">
+              Helped a retail company modernize its infrastructure
+              and improve scalability.
+            </p>
 
-    <article class="case-card">
-      <h3 class="case-card__title">
-        Data Analytics Platform
-      </h3>
+            <a href="./case-studies.html#cloud-migration" class="case-card__link" data-i18n="home.cases.cloud.link">
+              View Case Study
+            </a>
+          </article>
 
-      <p class="case-card__description">
-        Built an analytics platform for smarter business decisions.
-      </p>
+          <article class="case-card">
+            <h3 class="case-card__title" data-i18n="home.cases.analytics.title">
+              Data Analytics Platform
+            </h3>
 
-      <a href="./case-studies.html#data-analytics"
-         class="case-card__link">
-        View Case Study
-      </a>
-    </article>
-  </div>
-</section>
+            <p class="case-card__description" data-i18n="home.cases.analytics.description">
+              Built an analytics platform for smarter business decisions.
+            </p>
 
-<section class="cta" aria-labelledby="cta-title">
-  <h2 id="cta-title" class="cta__title">
-    Ready to transform your business?
-  </h2>
+            <a href="./case-studies.html#data-analytics" class="case-card__link" data-i18n="home.cases.analytics.link">
+              View Case Study
+            </a>
+          </article>
+        </div>
+      </section>
 
-  <p class="cta__description">
-    Let's discuss how NexaTech can help you achieve your goals.
-  </p>
+      <section class="cta" aria-labelledby="cta-title">
+        <h2 id="cta-title" class="cta__title" data-i18n="home.cta.title">
+          Ready to transform your business?
+        </h2>
 
-  <a href="./contact.html" class="cta__button">
-    Contact Us
-  </a>
-</section>
+        <p class="cta__description" data-i18n="home.cta.description">
+          Let's discuss how NexaTech can help you achieve your goals.
+        </p>
 
-</main>
-  
-<%- include('src/partials/footer.ejs') %>
+        <a href="./contact.html" class="cta__button" data-i18n="home.cta.button">
+          Contact Us
+        </a>
+      </section>
 
-  <script type="module" src="/src/js/main.js"></script>
+    </main>
+
+    <%- include('src/partials/footer.ejs') %>
+
+      <script type="module" src="/src/js/main.js"></script>
 </body>
+
 </html>

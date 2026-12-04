@@ -6,25 +6,29 @@
     <ul class="header__menu">
       <li>
         <a href="./index.html"
-           <%= page === 'home' ? 'aria-current="page"' : '' %>>
+           data-i18n="nav.home"
+           <%- page === 'home' ? 'aria-current="page"' : '' %>>
           Home
         </a>
       </li>
       <li>
         <a href="./services.html"
-           <%= page === 'services' ? 'aria-current="page"' : '' %>>
+           data-i18n="nav.services"
+           <%- page === 'services' ? 'aria-current="page"' : '' %>>
           Services
         </a>
       </li>
       <li>
         <a href="./case-studies.html"
-           <%= page === 'cases' ? 'aria-current="page"' : '' %>>
+           data-i18n="nav.cases"
+           <%- page === 'cases' ? 'aria-current="page"' : '' %>>
           Case Studies
         </a>
       </li>
       <li>
         <a href="./contact.html"
-           <%= page === 'contact' ? 'aria-current="page"' : '' %>>
+           data-i18n="nav.contact"
+           <%- page === 'contact' ? 'aria-current="page"' : '' %>>
           Contact
         </a>
       </li>
