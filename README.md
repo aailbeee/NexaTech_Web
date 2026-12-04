@@ -1,108 +1,95 @@
-# Web Labs Starter (Vite + json-server)
 
-A forkable starter for a 4-lab web course (HTML, SCSS, JS + API).
-- **No UI frameworks**; SCSS with mixins & functions.
-- **ES Modules**, simple class-based structure.
-- **json-server** bundled for mock API.
-- **ESLint** preconfigured.
+# NexaTech — IT Consulting Landing and Case Library
 
-[API documentation](./api/API_MAP.md)
+NexaTech is a multi-page educational website for a fictional IT consulting company. The project was developed as part of a Web Technologies laboratory assignment focused on semantic HTML, accessibility, reusable templates, and responsive images.
 
-## Quick start
+## Pages
+
+- **Home** (`index.html`) — company introduction, services, featured projects, and contact CTA.
+- **Services** (`services.html`) — IT consulting, cloud solutions, software development, and digital transformation.
+- **Case Studies** (`case-studies.html`) — technology projects, solutions, and outcomes.
+- **Contact** (`contact.html`) — contact information and an HTML contact form.
+
+## Technologies
+
+- HTML5 with semantic elements
+- EJS templates for reusable Header and Footer
+- Vite for development and production builds
+- SCSS with BEM naming conventions
+- Responsive WebP images using `picture` and `srcset`
+- Schema.org structured data (JSON-LD)
+- `data-i18n` attributes for future internationalization
+- ESLint for JavaScript code validation
+
+## Features
+
+- Four interconnected HTML pages
+- Semantic page structure and accessible navigation
+- Active navigation indicators with `aria-current`
+- Responsive Hero images
+- Reusable EJS partials
+- Contact form with native HTML validation
+- Structured data describing the organization
+- Internationalization-ready text attributes
+
+## Getting Started
+
+### Requirements
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/aailbeee/NexaTech_Web.git
+cd NexaTech_Web
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev:vite
 ```
-- App: http://localhost:5173
-- API: http://localhost:5174
 
-## Scripts Vite
-- `npm run dev:vite` – starts Vite + json-server concurrently
-- `npm run build:vite` – builds for production
-- `npm run preview:vite` – preview build locally
-- `npm run lint` – run ESLint
+Open `http://localhost:5173/` in your browser.
 
-## Scripts Webpack
-- `npm run dev:webpack` – starts Webpack + json-server concurrently
-- `npm run build:webpack` – builds for production
-- `npm run preview:webpack` – preview build locally
-- `npm run lint` – run ESLint
+## Production Build
 
-## Folder structure
-```
-public/
-src/
-  assets/
-  styles/        # SCSS 7–1 architecture
-    abstracts/   # _variables.scss, _functions.scss, _mixins.scss
-    base/        # _reset.scss, _typography.scss
-    components/  # _button.scss, _card.scss ...
-    layout/      # _grid.scss, _header.scss, _footer.scss
-    pages/       # _home.scss, _list.scss, ...
-    themes/
-    vendors/
-    main.scss
-  js/
-    api/
-      http.js        # axios instance
-      endpoints.js   # REST endpoints
-    core/
-      store.js       # minimal state/pubsub
-      utils.js
-    components/
-      # class-based components (ListView, Paginator, etc.)
-    pages/
-      # controllers per route/page
-    main.js
-  index.html
-vite.config.js
-.eslintrc.cjs
-DEVLOG.md
-Prompts.md
+Create the production build:
+
+```bash
+npm run build:vite
 ```
 
----
+Preview the production version:
 
-## LAB 1 – Figma (Web + Mobile), 4 pages (BEGINNER-FRIENDLY)
-**Goal:** build simple desktop & mobile mockups and reusable elements.
+```bash
+npm run preview:vite
+```
 
-### Required (6 pts)
-1) Colors: pick 3–5 main colors (background, text, accent).  
-2) Fonts: define 2 text styles (Headings, Body).  
-3) Components: Button (default + hover), Input (default).  
-4) Grids: 12-col (desktop ≥1280px), 4-col (mobile 360–390px).  
-5) Pages: Design **4 pages** in both desktop & mobile.
+The production preview is available at `http://localhost:4173/`.
 
-### Optional (to 8 pts)
-6) Use Auto layout on sections (cards, lists, forms).  
-7) Create a small library: buttons, inputs, cards.
+## Validation
 
-### Bonus (to 10–12 pts)
-8) Prototype one flow (e.g., Search → Details → Form).  
-9) Basic accessibility: check color contrast, add focus state.
+All four HTML pages were checked using the W3C Nu HTML Checker after the production build.
 
-**Submit:** Figma view link + short description of pages and chosen colors/fonts.
+The final validation results showed no HTML errors or warnings.
 
----
+## Project Status
 
-## LAB 2 – HTML & Semantics (skeleton)
-- 4 pages with semantic tags (header/nav/main/section/article/aside/footer).
-- Accessible images (alt), forms with labels.  
-- (+) Extra: server-side templating (EJS/Pug) for repeated parts.
+Web Technologies — Laboratory Work 2: Semantic HTML and Markup.
 
-## LAB 3 – SCSS & Responsive
-- SCSS 7–1, BEM.
-- Mixins & functions (grid, container, rem(), color helpers).
-- 3 breakpoints: 360–390 / 768 / ≥1280, responsive images.
+The project is prepared for further styling and interactivity in subsequent laboratory assignments.
 
-## LAB 4 – JS + API (json-server)
-- axios-based API client, list + filters + search + sort.
-- Pagination (buttons or infinite scroll).
-- Form with validation; localStorage cache.
-- (+) Optional: hash-router; debounce search; optimistic UI for likes.
+## Author
 
----
-
-## Academic honesty / AI usage
-- Keep a weekly **DEVLOG.md** and **Prompts.md** if AI was used.
-- Unique prefixes in class/selectors encouraged to reduce plagiarism.
+Educational project developed using the provided Web Technologies starter template.

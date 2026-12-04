@@ -4,6 +4,7 @@ import { defineConfig } from "vite";
 import { ViteEjsPlugin } from "vite-plugin-ejs";
 
 export default defineConfig({
+  base: "/NexaTech_Web/",
   plugins: [ViteEjsPlugin()],
   server: { port: 5173, open: true },
   preview: { port: 4173 },
