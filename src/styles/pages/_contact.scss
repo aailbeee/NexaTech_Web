@@ -1,0 +1,154 @@
+
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+@use "../abstracts/functions" as fn;
+
+// Page introduction
+.contact-intro {
+  @include m.container();
+  padding-block: v.$u-space-7;
+  text-align: left;
+
+  &__description {
+    max-width: 600px;
+    color: v.$u-color-muted;
+  }
+}
+
+// Main contact section
+.contact-content {
+  @include m.container();
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: v.$u-space-6;
+  padding-bottom: v.$u-space-8;
+
+  &__info,
+  &__form {
+    min-width: 0;
+    padding: v.$u-space-6;
+    background: v.$u-color-surface;
+    border-radius: v.$u-radius-md;
+  }
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__details {
+    margin-block: v.$u-space-5;
+    font-style: normal;
+
+    p {
+      margin-bottom: v.$u-space-2;
+    }
+
+    a {
+      color: v.$u-color-accent;
+      overflow-wrap: anywhere;
+
+      &:hover,
+      &:focus-visible {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__subtitle {
+    margin-top: v.$u-space-6;
+  }
+
+  @include m.respond(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+// Contact form
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: v.$u-space-4;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: v.$u-space-2;
+
+    label {
+      font-size: fn.rem(14);
+      font-weight: 600;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      min-width: 0;
+      padding: v.$u-space-3 v.$u-space-4;
+      border: 1px solid #cbd5e1;
+      border-radius: v.$u-radius-sm;
+      background: #ffffff;
+      color: v.$u-color-text;
+      font: inherit;
+      transition: border-color 0.2s ease,
+                  box-shadow 0.2s ease;
+
+      &::placeholder {
+        color: v.$u-color-muted;
+      }
+
+      &:focus-visible {
+        outline: none;
+        border-color: v.$u-color-accent;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      }
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+  }
+
+  &__button {
+    align-self: flex-start;
+    padding: v.$u-space-4 v.$u-space-5;
+    border: 0;
+    border-radius: v.$u-radius-sm;
+    background: v.$u-color-accent;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background: #1d4ed8;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$u-color-text;
+      outline-offset: 3px;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-content {
+    &__info,
+    &__form {
+      padding: v.$u-space-5;
+    }
+  }
+
+  .contact-form__button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form__button {
+    transition: none;
+  }
+}

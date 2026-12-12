@@ -1,0 +1,65 @@
+
+@media print {
+  @page {
+    margin: 15mm;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-size: 12pt;
+  }
+
+  .header,
+  .footer__nav,
+  .hero__button,
+  .cta__button,
+  .services-aside__link,
+  .contact-form__button {
+    display: none !important;
+  }
+
+  .hero,
+  .services,
+  .case-studies,
+  .cta,
+  .services-grid,
+  .cases-grid,
+  .project-highlights,
+  .contact-content {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 16px;
+    padding: 12px 0;
+    background: transparent;
+    color: #000000;
+  }
+
+  .service-card,
+  .case-card,
+  .project-detail,
+  .service-detail,
+  .process__step {
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: underline;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}

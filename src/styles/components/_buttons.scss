@@ -1,0 +1,55 @@
+
+@use "../abstracts/variables" as v;
+
+@mixin button-base {
+  display: inline-block;
+  padding: v.$u-space-4 v.$u-space-5;
+  border: 1px solid transparent;
+  border-radius: v.$u-radius-sm;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease,
+              color 0.2s ease,
+              transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$u-color-accent;
+    outline-offset: 3px;
+  }
+}
+
+.hero__button {
+  @include button-base;
+  background: v.$u-color-accent;
+  color: #ffffff;
+
+  &:hover {
+    background: #1d4ed8;
+  }
+}
+
+.cta__button {
+  @include button-base;
+  background: #ffffff;
+  color: v.$u-color-accent;
+
+  &:hover {
+    background: v.$u-color-surface;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__button,
+  .cta__button {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}

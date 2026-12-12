@@ -1,0 +1,50 @@
+
+@use "../abstracts/variables" as v;
+@use "../abstracts/functions" as fn;
+
+.case-card {
+  min-width: 0;
+  padding: v.$u-space-5;
+  background: v.$u-color-bg;
+  border: 1px solid #e2e8f0;
+  border-radius: v.$u-radius-sm;
+
+  &__image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    margin-bottom: 20px;
+    background: #dbeafe;
+    border-radius: v.$u-radius-sm;
+
+    img {
+      width: 48px;
+      height: 48px;
+    }
+  }
+
+  &__category {
+    display: block;
+    margin-bottom: v.$u-space-2;
+    color: v.$u-color-accent;
+    font-size: fn.rem(12);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__link {
+    color: v.$u-color-accent;
+    font-weight: 600;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+}

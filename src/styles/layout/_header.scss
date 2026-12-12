@@ -1,6 +1,54 @@
-// _header.scss
-@use "../abstracts/mixins" as *;
 
-.u-header { border-bottom: 1px solid rgba(255,255,255,.1); }
-.u-nav { @include container(); @include flex-center(16px); justify-content: space-between; padding-block: 12px; }
-.u-menu { @include flex-center(12px); list-style: none; margin: 0; padding: 0; }
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.header {
+  background-color: v.$u-color-bg;
+  border-bottom: 1px solid v.$u-color-surface;
+
+  &__nav {
+    @include m.container();
+    @include m.flex-center(v.$u-space-4);
+    justify-content: space-between;
+    padding-block: v.$u-space-4;
+  }
+
+  &__logo {
+    color: v.$u-color-accent;
+    font-size: 24px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  &__menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: v.$u-space-4;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    a {
+      color: v.$u-color-text;
+      font-weight: 500;
+      transition: color 0.2s ease;
+
+      &:hover,
+      &:focus-visible,
+      &[aria-current="page"] {
+        color: v.$u-color-accent;
+      }
+    }
+  }
+
+  @media (max-width: 767px) {
+    &__nav {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    &__menu {
+      gap: v.$u-space-3;
+    }
+  }
+}

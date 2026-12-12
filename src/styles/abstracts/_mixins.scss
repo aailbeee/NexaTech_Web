@@ -1,21 +1,54 @@
-// _mixins.scss
-@mixin container($max: 1200px) {
+
+@use "variables" as v;
+
+// Контейнер
+@mixin container($max: v.$u-container-width) {
   width: 100%;
   max-width: $max;
   margin-inline: auto;
-  padding-inline: 16px;
+  padding-inline: v.$u-space-4;
 }
 
-@mixin flex-center($gap: 8px) {
+// Flexbox
+@mixin flex-center($gap: v.$u-space-2) {
   display: flex;
   align-items: center;
   gap: $gap;
 }
 
+// Grid
+@mixin grid($columns: 12, $gap: v.$u-space-4) {
+  display: grid;
+  grid-template-columns: repeat($columns, minmax(0, 1fr));
+  gap: $gap;
+}
+
+// Типографіка
+@mixin typography($size: v.$u-font-base, $weight: 400, $line-height: 1.5) {
+  font-family: v.$u-font-family;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+}
+
+// Адаптивність
 @mixin respond($breakpoint) {
   @if $breakpoint == md {
-    @media (min-width: 768px) { @content; }
+    @media (min-width: v.$u-breakpoint-md) {
+      @content;
+    }
   } @else if $breakpoint == lg {
-    @media (min-width: 1280px) { @content; }
+    @media (min-width: v.$u-breakpoint-lg) {
+      @content;
+    }
   }
+}
+
+// Бонус: власна система колонок із gutters
+@mixin row($gutter: v.$u-space-4) {
+  @include grid(12, $gutter);
+}
+
+@mixin col($span: 12) {
+  grid-column: span $span;
 }

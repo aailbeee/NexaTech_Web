@@ -1,0 +1,147 @@
+
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+@use "../abstracts/functions" as fn;
+
+// Page introduction
+.cases-intro {
+  @include m.container();
+  padding-block: v.$u-space-7;
+  text-align: center;
+
+  &__description {
+    max-width: 600px;
+    margin-inline: auto;
+    color: v.$u-color-muted;
+  }
+}
+
+// Case studies cards
+.cases-grid {
+  @include m.container();
+  width: calc(100% - 32px);
+  margin-bottom: v.$u-space-7;
+  padding: v.$u-space-6;
+  background: v.$u-color-surface;
+  border-radius: v.$u-radius-md;
+
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: v.$u-space-5;
+  }
+
+  .case-card {
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+
+    &__title {
+      font-size: fn.rem(22);
+    }
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+    }
+  }
+
+  @include m.respond(md) {
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+// Project highlights
+.project-highlights {
+  @include m.container();
+  padding-block: v.$u-space-7;
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: v.$u-space-5;
+    margin-top: v.$u-space-6;
+  }
+}
+
+// Individual project details
+.project-detail {
+  min-width: 0;
+  padding: v.$u-space-6;
+  background: v.$u-color-surface;
+  border: 1px solid #e2e8f0;
+  border-radius: v.$u-radius-md;
+  scroll-margin-top: v.$u-space-7;
+
+  &__number {
+    color: v.$u-color-accent;
+    font-size: fn.rem(13);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  &__title {
+    font-size: fn.rem(24);
+  }
+
+  &__description,
+  &__text {
+    color: v.$u-color-muted;
+  }
+
+  &__subtitle {
+    margin-top: v.$u-space-5;
+    margin-bottom: v.$u-space-2;
+    font-size: fn.rem(18);
+    font-weight: 600;
+  }
+
+
+&__results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: v.$u-space-5;
+  margin-top: v.$u-space-5;
+}
+
+&__subtitle {
+  margin-top: 0;
+}
+
+&__text {
+  margin-bottom: 0;
+}
+
+@include m.respond(md) {
+  &__results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+}
+
+// Responsive spacing
+@media (max-width: 767px) {
+  .cases-grid {
+    padding: v.$u-space-5 v.$u-space-4;
+  }
+
+  .project-detail {
+    padding: v.$u-space-5;
+  }
+}
+
+// Accessibility
+@media (prefers-reduced-motion: reduce) {
+  .cases-grid .case-card {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}

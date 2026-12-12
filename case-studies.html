@@ -1,5 +1,7 @@
+
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,6 +13,7 @@
   <%- include('src/partials/header.ejs', { page: 'cases' }) %>
 
   <main>
+    <!-- Introduction -->
     <section class="cases-intro" aria-labelledby="cases-title">
       <h1 id="cases-title" class="cases-intro__title" data-i18n="cases.intro.title">
         Our Case Studies
@@ -21,10 +24,23 @@
       </p>
     </section>
 
+    <!-- Case Studies Grid -->
     <section class="cases-grid" aria-label="Technology projects">
       <div class="cases-grid__list">
+
         <article class="case-card">
-          <p class="case-card__category" data-i18n="cases.grid.cloud.category">Cloud Computing</p>
+          <div class="case-card__image">
+            <img
+              src="/images/icons/migration.svg"
+              alt=""
+              width="48"
+              height="48"
+            >
+          </div>
+
+          <p class="case-card__category" data-i18n="cases.grid.cloud.category">
+            Cloud Computing
+          </p>
 
           <h2 class="case-card__title" data-i18n="cases.grid.cloud.title">
             Cloud Migration Project
@@ -41,7 +57,18 @@
         </article>
 
         <article class="case-card">
-          <p class="case-card__category" data-i18n="cases.grid.analytics.category">Data Analytics</p>
+          <div class="case-card__image">
+            <img
+              src="/images/icons/analytics.svg"
+              alt=""
+              width="48"
+              height="48"
+            >
+          </div>
+
+          <p class="case-card__category" data-i18n="cases.grid.analytics.category">
+            Data Analytics
+          </p>
 
           <h2 class="case-card__title" data-i18n="cases.grid.analytics.title">
             Data Analytics Platform
@@ -55,9 +82,11 @@
             View Case Study
           </a>
         </article>
+
       </div>
     </section>
 
+    <!-- Project Highlights -->
     <section class="project-highlights" aria-labelledby="highlights-title">
       <h2 id="highlights-title" class="project-highlights__title" data-i18n="cases.highlights.title">
         Project Highlights
@@ -68,8 +97,12 @@
       </p>
 
       <div class="project-highlights__list">
+
+        <!-- Project 01 -->
         <article id="cloud-migration" class="project-detail">
-          <p class="project-detail__number" data-i18n="cases.details.cloud.number">PROJECT 01</p>
+          <p class="project-detail__number" data-i18n="cases.details.cloud.number">
+            PROJECT 01
+          </p>
 
           <h3 class="project-detail__title" data-i18n="cases.details.cloud.title">
             Cloud Migration Project
@@ -80,20 +113,35 @@
             infrastructure to support its growing operations.
           </p>
 
-          <h4 class="project-detail__subtitle" data-i18n="cases.details.cloud.solutionTitle">Solution</h4>
-          <p class="project-detail__text" data-i18n="cases.details.cloud.solutionText">
-            Migrated key systems to a cloud environment and optimized
-            infrastructure management.
-          </p>
+          <div class="project-detail__results">
+            <div class="project-detail__result">
+              <h4 class="project-detail__subtitle" data-i18n="cases.details.cloud.solutionTitle">
+                Solution
+              </h4>
 
-          <h4 class="project-detail__subtitle" data-i18n="cases.details.cloud.outcomeTitle">Outcome</h4>
-          <p class="project-detail__text" data-i18n="cases.details.cloud.outcomeText">
-            Improved scalability, flexibility, and system reliability.
-          </p>
+              <p class="project-detail__text" data-i18n="cases.details.cloud.solutionText">
+                Migrated key systems to a cloud environment and optimized
+                infrastructure management.
+              </p>
+            </div>
+
+            <div class="project-detail__result">
+              <h4 class="project-detail__subtitle" data-i18n="cases.details.cloud.outcomeTitle">
+                Outcome
+              </h4>
+
+              <p class="project-detail__text" data-i18n="cases.details.cloud.outcomeText">
+                Improved scalability, flexibility, and system reliability.
+              </p>
+            </div>
+          </div>
         </article>
 
+        <!-- Project 02 -->
         <article id="data-analytics" class="project-detail">
-          <p class="project-detail__number" data-i18n="cases.details.analytics.number">PROJECT 02</p>
+          <p class="project-detail__number" data-i18n="cases.details.analytics.number">
+            PROJECT 02
+          </p>
 
           <h3 class="project-detail__title" data-i18n="cases.details.analytics.title">
             Data Analytics Platform
@@ -104,18 +152,31 @@
             analyze data and make better decisions.
           </p>
 
-          <h4 class="project-detail__subtitle" data-i18n="cases.details.analytics.solutionTitle">Solution</h4>
-          <p class="project-detail__text" data-i18n="cases.details.analytics.solutionText">
-            Built a data analytics platform to collect, process,
-            and visualize business information.
-          </p>
+          <div class="project-detail__results">
+            <div class="project-detail__result">
+              <h4 class="project-detail__subtitle" data-i18n="cases.details.analytics.solutionTitle">
+                Solution
+              </h4>
 
-          <h4 class="project-detail__subtitle" data-i18n="cases.details.analytics.outcomeTitle">Outcome</h4>
-          <p class="project-detail__text" data-i18n="cases.details.analytics.outcomeText">
-            Enabled faster reporting, clearer insights,
-            and data-driven decisions.
-          </p>
+              <p class="project-detail__text" data-i18n="cases.details.analytics.solutionText">
+                Built a data analytics platform to collect, process,
+                and visualize business information.
+              </p>
+            </div>
+
+            <div class="project-detail__result">
+              <h4 class="project-detail__subtitle" data-i18n="cases.details.analytics.outcomeTitle">
+                Outcome
+              </h4>
+
+              <p class="project-detail__text" data-i18n="cases.details.analytics.outcomeText">
+                Enabled faster reporting, clearer insights,
+                and data-driven decisions.
+              </p>
+            </div>
+          </div>
         </article>
+
       </div>
     </section>
   </main>
@@ -124,4 +185,5 @@
 
   <script type="module" src="/src/js/main.js"></script>
 </body>
+
 </html>

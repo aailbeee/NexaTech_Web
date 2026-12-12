@@ -1,0 +1,49 @@
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.u-appear {
+  animation: appear 0.5s ease-out both;
+}
+
+.u-fade {
+  animation: fade 0.6s ease-out both;
+}
+
+.u-slide {
+  animation: slide 0.6s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .u-appear,
+  .u-fade,
+  .u-slide {
+    animation: none;
+  }
+}

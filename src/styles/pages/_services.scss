@@ -1,0 +1,228 @@
+
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+@use "../abstracts/functions" as fn;
+
+// Page introduction
+.services-intro {
+  @include m.container();
+  padding-block: v.$u-space-7;
+  text-align: center;
+
+  &__title {
+    color: v.$u-color-text;
+  }
+
+  &__description {
+    max-width: 600px;
+    margin-inline: auto;
+    color: v.$u-color-muted;
+  }
+}
+
+// Services grid
+.services-grid {
+  @include m.container();
+  padding-bottom: v.$u-space-7;
+
+width: calc(100% - 32px);
+margin-bottom: v.$u-space-7;
+padding: v.$u-space-6;
+background: v.$u-color-surface;
+border-radius: v.$u-radius-md;
+
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: v.$u-space-5;
+  }
+
+  .service-card {
+    min-height: 200px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+    }
+
+    &__title {
+      font-size: fn.rem(22);
+    }
+  }
+
+  @include m.respond(md) {
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @include m.respond(lg) {
+    &__list {
+      @include m.row(v.$u-space-5);
+    }
+
+    .service-card {
+      @include m.col(6);
+    }
+  }
+}
+
+// Our Process
+.process {
+  @include m.container();
+  padding-block: v.$u-space-7;
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: v.$u-space-5;
+    margin-top: v.$u-space-6;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__step {
+    min-width: 0;
+    padding: v.$u-space-5;
+    background: v.$u-color-surface;
+    border-radius: v.$u-radius-md;
+
+    p {
+      margin-bottom: 0;
+      color: v.$u-color-muted;
+    }
+  }
+
+  &__number {
+    display: inline-block;
+    margin-bottom: v.$u-space-4;
+    color: v.$u-color-accent;
+    font-size: fn.rem(28);
+    font-weight: 700;
+  }
+
+  &__step-title {
+    font-size: fn.rem(20);
+  }
+
+  @include m.respond(md) {
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @include m.respond(lg) {
+    &__list {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}
+
+// Detailed service descriptions
+.service-details {
+  @include m.container();
+  padding-block: v.$u-space-7;
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: v.$u-space-5;
+    margin-top: v.$u-space-6;
+  }
+
+  @include m.respond(md) {
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+.service-detail {
+  min-width: 0;
+  padding: v.$u-space-5;
+  background: v.$u-color-surface;
+  border: 1px solid #e2e8f0;
+  border-radius: v.$u-radius-md;
+  scroll-margin-top: v.$u-space-7;
+
+  &__title {
+    font-size: fn.rem(22);
+  }
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__features {
+    margin: v.$u-space-4 0 0;
+    padding-left: v.$u-space-5;
+
+    li {
+      margin-bottom: v.$u-space-2;
+      line-height: 1.5;
+    }
+
+    li::marker {
+      color: v.$u-color-accent;
+    }
+  }
+}
+
+// Consultation block
+.services-aside {
+  @include m.container();
+  width: calc(100% - 32px);
+  margin-block: v.$u-space-7;
+  padding: v.$u-space-7 v.$u-space-5;
+  background: v.$u-color-accent;
+  color: #ffffff;
+  border-radius: v.$u-radius-md;
+  text-align: center;
+
+  &__description {
+    max-width: 600px;
+    margin-inline: auto;
+    color: #ffffff;
+  }
+
+  &__link {
+    display: inline-block;
+    padding: v.$u-space-4 v.$u-space-5;
+    background: #ffffff;
+    color: v.$u-color-accent;
+    border-radius: v.$u-radius-sm;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      background: v.$u-color-surface;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services-grid .service-card {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .services-aside {
+    padding: v.$u-space-6 v.$u-space-4;
+  }
+}

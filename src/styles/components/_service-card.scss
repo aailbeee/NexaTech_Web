@@ -1,0 +1,31 @@
+
+@use "../abstracts/variables" as v;
+
+.service-card {
+  min-width: 0;
+  padding: v.$u-space-5;
+  background: v.$u-color-bg;
+  border: 1px solid #e2e8f0;
+  border-radius: v.$u-radius-sm;
+
+  &__icon {
+    display: block;
+    width: 32px;
+    height: 32px;
+    margin-bottom: v.$u-space-4;
+  }
+
+  &__description {
+    color: v.$u-color-muted;
+  }
+
+  &__link {
+    color: v.$u-color-accent;
+    font-weight: 600;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+}
