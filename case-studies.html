@@ -15,168 +15,48 @@
   <main>
     <!-- Introduction -->
     <section class="cases-intro" aria-labelledby="cases-title">
-      <h1 id="cases-title" class="cases-intro__title" data-i18n="cases.intro.title">
+      <h1 id="cases-title" class="cases-intro__title">
         Our Case Studies
       </h1>
 
-      <p class="cases-intro__description" data-i18n="cases.intro.description">
+      <p class="cases-intro__description">
         Explore how we help businesses solve challenges through technology.
       </p>
     </section>
 
-    <!-- Case Studies Grid -->
-    <section class="cases-grid" aria-label="Technology projects">
-      <div class="cases-grid__list">
+    <!-- Case Studies List -->
+    <section class="cases-grid" id="cases-list"
+             aria-label="Technology projects">
 
-        <article class="case-card">
-          <div class="case-card__image">
-            <img
-              src="/images/icons/migration.svg"
-              alt=""
-              width="48"
-              height="48"
-            >
-          </div>
-
-          <p class="case-card__category" data-i18n="cases.grid.cloud.category">
-            Cloud Computing
-          </p>
-
-          <h2 class="case-card__title" data-i18n="cases.grid.cloud.title">
-            Cloud Migration Project
-          </h2>
-
-          <p class="case-card__description" data-i18n="cases.grid.cloud.description">
-            Helped a retail company modernize its infrastructure
-            and improve scalability.
-          </p>
-
-          <a href="#cloud-migration" class="case-card__link" data-i18n="cases.grid.cloud.link">
-            View Case Study
-          </a>
-        </article>
-
-        <article class="case-card">
-          <div class="case-card__image">
-            <img
-              src="/images/icons/analytics.svg"
-              alt=""
-              width="48"
-              height="48"
-            >
-          </div>
-
-          <p class="case-card__category" data-i18n="cases.grid.analytics.category">
-            Data Analytics
-          </p>
-
-          <h2 class="case-card__title" data-i18n="cases.grid.analytics.title">
-            Data Analytics Platform
-          </h2>
-
-          <p class="case-card__description" data-i18n="cases.grid.analytics.description">
-            Built an analytics platform for smarter business decisions.
-          </p>
-
-          <a href="#data-analytics" class="case-card__link" data-i18n="cases.grid.analytics.link">
-            View Case Study
-          </a>
-        </article>
-
+      <div class="cases-grid__list" aria-live="polite">
+        <p class="cases-grid__loading" role="status">
+          Loading case studies...
+        </p>
       </div>
+
+      <div class="cases-grid__pagination"></div>
     </section>
 
-    <!-- Project Highlights -->
-    <section class="project-highlights" aria-labelledby="highlights-title">
-      <h2 id="highlights-title" class="project-highlights__title" data-i18n="cases.highlights.title">
+    <!-- Dynamic Project Details -->
+    <section
+      class="project-highlights"
+      id="case-details"
+      aria-labelledby="highlights-title"
+      hidden
+    >
+      <a href="#/list" class="project-highlights__back">
+        &larr; Back to Case Studies
+      </a>
+
+      <h2 id="highlights-title" class="project-highlights__title">
         Project Highlights
       </h2>
 
-      <p class="project-highlights__description" data-i18n="cases.highlights.description">
+      <p class="project-highlights__description">
         Discover the challenges, solutions, and outcomes behind our projects.
       </p>
 
-      <div class="project-highlights__list">
-
-        <!-- Project 01 -->
-        <article id="cloud-migration" class="project-detail">
-          <p class="project-detail__number" data-i18n="cases.details.cloud.number">
-            PROJECT 01
-          </p>
-
-          <h3 class="project-detail__title" data-i18n="cases.details.cloud.title">
-            Cloud Migration Project
-          </h3>
-
-          <p class="project-detail__description" data-i18n="cases.details.cloud.description">
-            A retail company needed a more scalable and reliable IT
-            infrastructure to support its growing operations.
-          </p>
-
-          <div class="project-detail__results">
-            <div class="project-detail__result">
-              <h4 class="project-detail__subtitle" data-i18n="cases.details.cloud.solutionTitle">
-                Solution
-              </h4>
-
-              <p class="project-detail__text" data-i18n="cases.details.cloud.solutionText">
-                Migrated key systems to a cloud environment and optimized
-                infrastructure management.
-              </p>
-            </div>
-
-            <div class="project-detail__result">
-              <h4 class="project-detail__subtitle" data-i18n="cases.details.cloud.outcomeTitle">
-                Outcome
-              </h4>
-
-              <p class="project-detail__text" data-i18n="cases.details.cloud.outcomeText">
-                Improved scalability, flexibility, and system reliability.
-              </p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 02 -->
-        <article id="data-analytics" class="project-detail">
-          <p class="project-detail__number" data-i18n="cases.details.analytics.number">
-            PROJECT 02
-          </p>
-
-          <h3 class="project-detail__title" data-i18n="cases.details.analytics.title">
-            Data Analytics Platform
-          </h3>
-
-          <p class="project-detail__description" data-i18n="cases.details.analytics.description">
-            A growing business needed a centralized platform to
-            analyze data and make better decisions.
-          </p>
-
-          <div class="project-detail__results">
-            <div class="project-detail__result">
-              <h4 class="project-detail__subtitle" data-i18n="cases.details.analytics.solutionTitle">
-                Solution
-              </h4>
-
-              <p class="project-detail__text" data-i18n="cases.details.analytics.solutionText">
-                Built a data analytics platform to collect, process,
-                and visualize business information.
-              </p>
-            </div>
-
-            <div class="project-detail__result">
-              <h4 class="project-detail__subtitle" data-i18n="cases.details.analytics.outcomeTitle">
-                Outcome
-              </h4>
-
-              <p class="project-detail__text" data-i18n="cases.details.analytics.outcomeText">
-                Enabled faster reporting, clearer insights,
-                and data-driven decisions.
-              </p>
-            </div>
-          </div>
-        </article>
-
+      <div class="project-highlights__list" aria-live="polite">
       </div>
     </section>
   </main>

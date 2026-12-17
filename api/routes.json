@@ -21,6 +21,7 @@
   "/topic4/services": "/t4_services",
   "/topic4/services/:id": "/t4_services/:id",
   "/topic4/cases": "/t4_cases",
+  "/topic4/cases/:id": "/t4_cases/:id",
   "/topic4/team": "/t4_team",
   "/topic4/contacts": "/t4_contacts",
   "/topic4/services/:id/cases": "/t4_cases?serviceId=:id",

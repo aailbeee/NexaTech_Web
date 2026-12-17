@@ -152,3 +152,31 @@
     transition: none;
   }
 }
+
+
+.contact-form {
+  &__status {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+
+    &:empty {
+      display: none;
+    }
+
+    &--success {
+      color: #15803d;
+    }
+
+    &--error {
+      color: #b91c1c;
+    }
+  }
+
+  &__button {
+    &:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+  }
+}

@@ -21,3 +21,6 @@
 @use "pages/services";
 @use "pages/case-studies";
 @use "pages/contact";
+
+@use "components/pagination";
+@use "components/case-filters";
